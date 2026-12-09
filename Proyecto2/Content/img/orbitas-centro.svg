@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <rect width="1600" height="900" fill="#0a0614"/>
+  <g fill="none" stroke="#a78bfa">
+    <circle cx="800" cy="450" r="140" stroke-opacity=".30"/>
+    <circle cx="800" cy="450" r="260" stroke-opacity=".24"/>
+    <circle cx="800" cy="450" r="380" stroke-opacity=".19"/>
+    <circle cx="800" cy="450" r="500" stroke-opacity=".14"/>
+    <circle cx="800" cy="450" r="620" stroke-opacity=".10"/>
+    <circle cx="800" cy="450" r="740" stroke-opacity=".07"/>
+  </g>
+  <circle cx="1129" cy="260" r="5" fill="#f0abfc"/>
+  <circle cx="217" cy="238" r="4" fill="#a78bfa"/>
+  <circle cx="670" cy="675" r="4" fill="#f0abfc"/>
+  <circle cx="1050" cy="883" r="3" fill="#a78bfa"/>
+</svg>

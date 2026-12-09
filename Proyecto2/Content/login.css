@@ -1,0 +1,59 @@
+body.login-split {
+    background: #0d0820;
+    color: #f3e8ff;
+}
+
+.login-foto {
+    padding: 2rem;
+    text-align: center;
+    background: #0a0614 url('img/orbitas-centro.svg') center / cover no-repeat;
+    border-right: 1px solid rgba(167, 139, 250, .25);
+}
+
+.login-foto .anillo { width: 72px; height: 72px; }
+.login-foto .anillo::after { top: 6px; right: 8px; width: 10px; height: 10px; }
+
+.login-caja {
+    width: 100%;
+    max-width: 330px;
+}
+
+.login-titulo {
+    margin-bottom: 1.5rem;
+    font-size: 1.75rem;
+    font-weight: 300;
+    letter-spacing: .02em;
+}
+
+.login-pill {
+    height: 50px;
+    padding: 0 1.5rem;
+    border-radius: 50rem;
+}
+
+.login-boton {
+    height: 48px;
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.form-check-input:checked {
+    background-color: #a78bfa;
+    border-color: #a78bfa;
+}
+
+.login-enlace {
+    display: block;
+    margin-top: .9rem;
+    text-align: center;
+    font-size: .8rem;
+    color: #c4b5fd;
+    text-decoration: none;
+}
+
+.login-enlace:hover {
+    color: #ddd6fe;
+    text-decoration: underline;
+}
